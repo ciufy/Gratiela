@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ro">
 <head>
@@ -9,9 +8,9 @@
 
 <style>
 :root {
---ink:#fff8f4;
---gold:#f7d99a;
---pink:#ffb8cf;
+  --ink:#fff8f4;
+  --gold:#f7d99a;
+  --pink:#ffb8cf;
 }
 
 * { box-sizing:border-box; }
@@ -19,236 +18,259 @@
 html { scroll-behavior:smooth; }
 
 body {
-margin:0;
-background:#100b1b;
-color:var(--ink);
-font-family:Georgia,'Times New Roman',serif;
-overflow-x:hidden;
+  margin:0;
+  background:#100b1b;
+  color:var(--ink);
+  font-family:Georgia,'Times New Roman',serif;
+  overflow-x:hidden;
 }
 
 body:before {
-content:"";
-position:fixed;
-inset:0;
-z-index:-2;
-background:
-radial-gradient(ellipse at 18% 18%,#65375e 0,transparent 36%),
-radial-gradient(ellipse at 82% 35%,#3b285e 0,transparent 40%),
-linear-gradient(145deg,#100b1b,#21132c 55%,#120d20);
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  background:
+    radial-gradient(ellipse at 18% 18%,#65375e 0,transparent 36%),
+    radial-gradient(ellipse at 82% 35%,#3b285e 0,transparent 40%),
+    linear-gradient(145deg,#100b1b,#21132c 55%,#120d20);
 }
 
-#stars,#petals {
-position:fixed;
-inset:0;
-pointer-events:none;
+#stars {
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:-1;
 }
 
-#stars { z-index:-1; }
-#petals { z-index:5; overflow:hidden; }
+#petals {
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  overflow:hidden;
+  z-index:5;
+}
 
 .star {
-position:absolute;
-width:2px;
-height:2px;
-background:#fff3cf;
-border-radius:50%;
-opacity:.5;
-animation:twinkle 3s infinite alternate;
+  position:absolute;
+  width:2px;
+  height:2px;
+  background:#fff3cf;
+  border-radius:50%;
+  opacity:.5;
+  animation:twinkle 3s infinite alternate;
 }
 
 @keyframes twinkle {
-to { opacity:1; transform:scale(1.9); }
+  to { opacity:1; transform:scale(1.9); }
 }
 
 .hero {
-min-height:100svh;
-display:grid;
-place-items:center;
-text-align:center;
-padding:80px 22px;
-position:relative;
+  min-height:100svh;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:90px 22px;
+  position:relative;
 }
 
 .hero-inner {
-max-width:850px;
-animation:rise 1.4s ease both;
+  max-width:850px;
+  animation:rise 1.4s ease both;
 }
 
 .eyebrow {
-letter-spacing:.34em;
-text-transform:uppercase;
-font:11px Arial,sans-serif;
-color:var(--gold);
+  letter-spacing:.34em;
+  text-transform:uppercase;
+  font:11px Arial,sans-serif;
+  color:var(--gold);
 }
 
 h1 {
-font-size:clamp(54px,11vw,112px);
-font-weight:400;
-line-height:.98;
-margin:24px 0 18px;
-background:linear-gradient(110deg,#fff8e9,#f4c8d8 45%,#f6dfaa 75%,#fff);
-background-size:220%;
--webkit-background-clip:text;
-background-clip:text;
-color:transparent;
-animation:shine 7s linear infinite;
+  font-size:clamp(54px,11vw,112px);
+  font-weight:400;
+  line-height:.98;
+  margin:24px 0 18px;
+  background:linear-gradient(110deg,#fff8e9,#f4c8d8 45%,#f6dfaa 75%,#fff);
+  background-size:220%;
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  animation:shine 7s linear infinite;
 }
 
 @keyframes shine {
-to { background-position:220% center; }
+  to { background-position:220% center; }
 }
 
 .subtitle {
-font-size:clamp(18px,3vw,25px);
-color:#f3dfe9;
-line-height:1.6;
-margin:0 auto 34px;
-max-width:620px;
+  font-size:clamp(18px,3vw,25px);
+  color:#f3dfe9;
+  line-height:1.6;
+  margin:0 auto 34px;
+  max-width:620px;
 }
 
 .cta {
-border:1px solid #e9c98d;
-background:linear-gradient(135deg,#f6dba7,#e9aebe);
-color:#2a172b;
-padding:15px 28px;
-border-radius:999px;
-font:bold 12px Arial,sans-serif;
-letter-spacing:.12em;
-text-transform:uppercase;
-cursor:pointer;
-box-shadow:0 0 35px #e6aeca44;
-transition:.3s;
+  border:1px solid #e9c98d;
+  background:linear-gradient(135deg,#f6dba7,#e9aebe);
+  color:#2a172b;
+  padding:15px 28px;
+  border-radius:999px;
+  font:bold 12px Arial,sans-serif;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  cursor:pointer;
+  box-shadow:0 0 35px #e6aeca44;
+  transition:.3s;
 }
 
 .cta:hover {
-transform:translateY(-3px);
-box-shadow:0 0 50px #e6aeca88;
+  transform:translateY(-3px);
+  box-shadow:0 0 50px #e6aeca88;
 }
 
 .scroll {
-position:absolute;
-bottom:28px;
-left:50%;
-transform:translateX(-50%);
-font:10px Arial,sans-serif;
-letter-spacing:.25em;
-color:#d9bfd4;
+  position:absolute;
+  bottom:28px;
+  left:50%;
+  transform:translateX(-50%);
+  font:10px Arial,sans-serif;
+  letter-spacing:.25em;
+  color:#d9bfd4;
 }
 
 section { padding:90px 22px; }
 
 .card {
-max-width:790px;
-margin:auto;
-text-align:center;
-padding:clamp(28px,6vw,58px);
-border:1px solid #f4d8e033;
-border-radius:28px;
-background:linear-gradient(145deg,#ffffff0d,#ffffff04);
-backdrop-filter:blur(12px);
-box-shadow:0 25px 90px #0005;
+  max-width:790px;
+  margin:auto;
+  text-align:center;
+  padding:clamp(28px,6vw,58px);
+  border:1px solid #f4d8e033;
+  border-radius:28px;
+  background:linear-gradient(145deg,#ffffff0d,#ffffff04);
+  backdrop-filter:blur(12px);
+  box-shadow:0 25px 90px #0005;
 }
 
 .ornament {
-color:var(--gold);
-font-size:25px;
-letter-spacing:.5em;
+  color:var(--gold);
+  font-size:25px;
+  letter-spacing:.5em;
 }
 
 h2 {
-font-size:clamp(30px,6vw,48px);
-font-weight:400;
-margin:20px 0;
-color:#ffe8ef;
+  font-size:clamp(30px,6vw,48px);
+  font-weight:400;
+  margin:20px 0;
+  color:#ffe8ef;
 }
 
 .message {
-font-size:clamp(17px,2.4vw,21px);
-line-height:1.9;
-color:#f0dfe9;
+  font-size:clamp(17px,2.4vw,21px);
+  line-height:1.9;
+  color:#f0dfe9;
 }
 
 .signature {
-margin-top:30px;
-color:var(--gold);
-font-style:italic;
-font-size:22px;
+  margin-top:30px;
+  color:var(--gold);
+  font-style:italic;
+  font-size:22px;
 }
 
 .wish {
-padding:80px 20px;
-text-align:center;
+  padding:80px 20px;
+  text-align:center;
 }
 
 .wish p {
-font-size:clamp(22px,4vw,34px);
-line-height:1.5;
-max-width:760px;
-margin:20px auto;
-color:#f9e8ed;
+  font-size:clamp(22px,4vw,34px);
+  line-height:1.5;
+  max-width:760px;
+  margin:20px auto;
+  color:#f9e8ed;
 }
 
 #surprise {
-display:none;
-margin:30px auto 0;
-max-width:570px;
-color:#ffe6ef;
-font-size:20px;
-line-height:1.7;
-animation:rise .8s ease both;
+  display:none;
+  margin:30px auto 0;
+  max-width:570px;
+  color:#ffe6ef;
+  font-size:20px;
+  line-height:1.7;
+  animation:rise .8s ease both;
 }
 
 footer {
-text-align:center;
-padding:35px 20px 90px;
-color:#c5aabd;
-font:11px Arial,sans-serif;
-letter-spacing:.15em;
+  text-align:center;
+  padding:35px 20px 55px;
+  color:#c5aabd;
+  font:11px Arial,sans-serif;
+  letter-spacing:.15em;
 }
 
 .petal {
-position:absolute;
-top:-30px;
-width:13px;
-height:19px;
-border-radius:90% 0 90% 0;
-background:linear-gradient(135deg,#ffdce8,#d77a9d);
-opacity:.75;
-animation:fall linear forwards;
+  position:absolute;
+  top:-30px;
+  width:13px;
+  height:19px;
+  border-radius:90% 0 90% 0;
+  background:linear-gradient(135deg,#ffdce8,#d77a9d);
+  opacity:.75;
+  animation:fall linear forwards;
 }
 
 @keyframes fall {
-to {
-transform:translate3d(var(--drift),110vh,0) rotate(680deg);
-opacity:.08;
-}
+  to {
+    transform:translate3d(var(--drift),110vh,0) rotate(680deg);
+    opacity:.08;
+  }
 }
 
 @keyframes rise {
-from { opacity:0; transform:translateY(25px); }
-to { opacity:1; transform:translateY(0); }
+  from { opacity:0; transform:translateY(25px); }
+  to { opacity:1; transform:translateY(0); }
 }
 
+/* BUTON MUZICA SUS */
 .music-toggle {
-position:fixed;
-right:18px;
-bottom:18px;
-z-index:100;
-border:1px solid #f1d49a;
-background:linear-gradient(135deg,#f6dba7,#e9aebe);
-color:#28172b;
-padding:14px 20px;
-border-radius:30px;
-font:bold 12px Arial,sans-serif;
-cursor:pointer;
-box-shadow:0 6px 25px #0005;
+  position:fixed;
+  right:18px;
+  top:18px;
+  z-index:100;
+  border:1px solid #f1d49a;
+  background:linear-gradient(135deg,#f6dba7,#e9aebe);
+  color:#28172b;
+  padding:14px 20px;
+  border-radius:30px;
+  font:bold 12px Arial,sans-serif;
+  letter-spacing:.04em;
+  cursor:pointer;
+  box-shadow:0 6px 25px #0005;
+  transition:.3s;
+}
+
+.music-toggle:hover {
+  transform:scale(1.05);
+  box-shadow:0 0 30px #e6aeca88;
+}
+
+@media(max-width:480px) {
+  .music-toggle {
+    right:12px;
+    top:12px;
+    padding:12px 15px;
+    font-size:11px;
+  }
 }
 
 @media(prefers-reduced-motion:reduce) {
-*,*:before,*:after {
-animation-duration:.01ms!important;
-scroll-behavior:auto!important;
-}
+  *,*:before,*:after {
+    animation-duration:.01ms!important;
+    scroll-behavior:auto!important;
+  }
 }
 </style>
 </head>
@@ -259,100 +281,104 @@ scroll-behavior:auto!important;
 <div id="petals"></div>
 
 <header class="hero">
-<div class="hero-inner">
-<div class="eyebrow">O zi specială • Un suflet minunat</div>
+  <div class="hero-inner">
+    <div class="eyebrow">O zi specială • Un suflet minunat</div>
 
-<h1>La mulți ani,<br>Gratiela!</h1>
+    <h1>La mulți ani,<br>Gratiela!</h1>
 
-<p class="subtitle">
-Astăzi, lumea are un motiv în plus să fie mai frumoasă.
-Iar motivul ești chiar tu. ✨
-</p>
+    <p class="subtitle">
+      Astăzi, lumea are un motiv în plus să fie mai frumoasă.
+      Iar motivul ești chiar tu. ✨
+    </p>
 
-<button class="cta" onclick="document.getElementById('mesaj').scrollIntoView({behavior:'smooth'})">
-Deschide surpriza
-</button>
-</div>
+    <button class="cta"
+      onclick="document.getElementById('mesaj').scrollIntoView({behavior:'smooth'})">
+      Deschide surpriza
+    </button>
+  </div>
 
-<div class="scroll">DERULEAZĂ ÎNCET ↓</div>
+  <div class="scroll">DERULEAZĂ ÎNCET ↓</div>
 </header>
 
 <section id="mesaj">
-<div class="card">
-<div class="ornament">✧ ✦ ✧</div>
+  <div class="card">
+    <div class="ornament">✧ ✦ ✧</div>
 
-<h2>Pentru tine, Gratiela</h2>
+    <h2>Pentru tine, Gratiela</h2>
 
-<p class="message">
-Îți doresc o zi plină de lumină, zâmbete sincere și momente pe care să le păstrezi mereu în suflet. Să ai parte de oameni frumoși, de visuri care prind aripi și de motive nenumărate să zâmbești.
-<br><br>
-Fie ca fiecare zi din noul an să-ți aducă ceva bun, surprize neașteptate și amintiri de neuitat. Să nu uiți niciodată cât de specială ești!
-</p>
+    <p class="message">
+      Îți doresc o zi plină de lumină, zâmbete sincere și momente pe care să le păstrezi mereu în suflet. Să ai parte de oameni frumoși, de visuri care prind aripi și de motive nenumărate să zâmbești.
+      <br><br>
+      Fie ca fiecare zi din noul an să-ți aducă ceva bun, surprize neașteptate și amintiri de neuitat. Să nu uiți niciodată cât de specială ești!
+    </p>
 
-<div class="signature">Cu cele mai frumoase gânduri ♡</div>
-</div>
+    <div class="signature">Cu cele mai frumoase gânduri ♡</div>
+  </div>
 </section>
 
 <section class="wish">
-<div class="ornament">❀</div>
+  <div class="ornament">❀</div>
 
-<p>
-„Unele persoane fac lumea mai frumoasă doar prin felul lor de a fi.”
-</p>
+  <p>
+    „Unele persoane fac lumea mai frumoasă doar prin felul lor de a fi.”
+  </p>
 
-<button class="cta" id="surpriseBtn">
-Apasă pentru încă o surpriză
-</button>
+  <button class="cta" id="surpriseBtn">
+    Apasă pentru încă o surpriză
+  </button>
 
-<div id="surprise">
-Gratiela, să-ți fie viața la fel de strălucitoare ca stelele din seara aceasta. La mulți ani! 🌙💗
-</div>
+  <div id="surprise">
+    Gratiela, să-ți fie viața la fel de strălucitoare ca stelele din seara aceasta. La mulți ani! 🌙💗
+  </div>
 </section>
 
 <footer>
-CREAT CU GÂNDURI FRUMOASE, SPECIAL PENTRU GRĂTIELA ✨
+  CREAT CU GÂNDURI FRUMOASE, SPECIAL PENTRU GRĂTIELA ✨
 </footer>
 
-<!-- MUZICA -->
+<!-- FISIER AUDIO -->
 <audio id="birthdayMusic" loop preload="auto">
-<source src="./1.mp3" type="audio/mpeg">
+  <source src="./1.mp3" type="audio/mpeg">
 </audio>
 
+<!-- BUTON MUZICA -->
 <button id="musicToggle" class="music-toggle" type="button">
-♫ Apasă pentru muzică
+  ♫ Apasă pentru muzică
 </button>
 
 <script>
 // STELE
-const stars = document.getElementById('stars');
+const stars=document.getElementById('stars');
 
 for(let i=0;i<95;i++){
-const s=document.createElement('i');
-s.className='star';
-s.style.left=Math.random()*100+'%';
-s.style.top=Math.random()*100+'%';
-s.style.animationDelay=Math.random()*4+'s';
-s.style.opacity=.2+Math.random()*.7;
-stars.appendChild(s);
+  const s=document.createElement('i');
+  s.className='star';
+  s.style.left=Math.random()*100+'%';
+  s.style.top=Math.random()*100+'%';
+  s.style.animationDelay=Math.random()*4+'s';
+  s.style.opacity=.2+Math.random()*.7;
+  stars.appendChild(s);
 }
 
 // PETale
 function petals(){
-const p=document.createElement('i');
-p.className='petal';
-p.style.left=Math.random()*100+'%';
-p.style.setProperty('--drift',(Math.random()*180-90)+'px');
-p.style.animationDuration=(7+Math.random()*7)+'s';
-document.getElementById('petals').appendChild(p);
-setTimeout(()=>p.remove(),14500);
+  const p=document.createElement('i');
+  p.className='petal';
+  p.style.left=Math.random()*100+'%';
+  p.style.setProperty('--drift',(Math.random()*180-90)+'px');
+  p.style.animationDuration=(7+Math.random()*7)+'s';
+
+  document.getElementById('petals').appendChild(p);
+
+  setTimeout(()=>p.remove(),14500);
 }
 
 setInterval(petals,520);
 
 // SURPRIZA
 document.getElementById('surpriseBtn').addEventListener('click',()=>{
-document.getElementById('surprise').style.display='block';
-document.getElementById('surpriseBtn').textContent='Surpriză dezvăluită ♡';
+  document.getElementById('surprise').style.display='block';
+  document.getElementById('surpriseBtn').textContent='Surpriză dezvăluită ♡';
 });
 
 // MUZICA
@@ -362,25 +388,25 @@ const btn=document.getElementById('musicToggle');
 audio.volume=0.7;
 
 btn.addEventListener('click',async()=>{
-if(audio.paused){
-try{
-await audio.play();
-btn.textContent='♫ Muzica este pornită';
-}catch(error){
-btn.textContent='Verifică fișierul 1.mp3';
-}
-}else{
-audio.pause();
-btn.textContent='♫ Apasă pentru muzică';
-}
+  if(audio.paused){
+    try {
+      await audio.play();
+      btn.textContent='♫ Muzica este pornită';
+    } catch(error) {
+      btn.textContent='Verifică fișierul 1.mp3';
+    }
+  } else {
+    audio.pause();
+    btn.textContent='♫ Apasă pentru muzică';
+  }
 });
 
 audio.addEventListener('play',()=>{
-btn.textContent='♫ Muzica este pornită';
+  btn.textContent='♫ Muzica este pornită';
 });
 
 audio.addEventListener('pause',()=>{
-btn.textContent='♫ Apasă pentru muzică';
+  btn.textContent='♫ Apasă pentru muzică';
 });
 </script>
 
